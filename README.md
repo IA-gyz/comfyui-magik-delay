@@ -1,6 +1,6 @@
 # Magik Delay
 
-Extract the `Magik_Delay` folder into `ComfyUI/custom_nodes/`, then restart ComfyUI.
+Extract the `comfyui-magik-delay` folder into `ComfyUI/custom_nodes/`, then restart ComfyUI.
 Find **Magik Delay** under **Magik / Utilities**.
 
 Connect any data to **value**, set **seconds**, and connect the output to the
